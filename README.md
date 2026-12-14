@@ -4,7 +4,7 @@ Personal portfolio website built for the Cybrexa Cybersecurity Internship
 . Static, dependency-free, and designed around a
 "security clearance dossier" visual theme.
 
-**Live demo:** cybrexa-secureprofile.netlify.app
+**Live demo:** cybrexa-secure-profile.netlify.app
 
 ## Pages
 
